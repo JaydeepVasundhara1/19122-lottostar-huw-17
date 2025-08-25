@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: 53eb7fc644be5a54681e664d1f968714
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Rubik
+  fontNames:
+  - Rubik
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 619ce6607e282ae489e08c5c05302ceb, type: 3}
+  - {fileID: 12800000, guid: 2176490364e107545b5bd6a90b59a06b, type: 3}
+  - {fileID: 12800000, guid: 92369bf5335e9314a86d3ede8562aea4, type: 3}
+  - {fileID: 12800000, guid: b2ebb4765363e5b4f8f1f64aa771c0f3, type: 3}
+  - {fileID: 12800000, guid: 11d3d268a1df3ac438735014bab4099c, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

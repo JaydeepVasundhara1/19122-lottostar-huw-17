@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 9f16a45d70bf4490f8ca19083ddda8a5
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Aileron
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 7827de564a70f44ad859371655d41235, type: 3}
+  - {fileID: 12800000, guid: 93d2b6696570e42a6aaf6d07916e76c7, type: 3}
+  - {fileID: 12800000, guid: 90b90821f2c264d7c83bf15580600b6c, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
